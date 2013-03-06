@@ -5,8 +5,7 @@ PyUserInput is composed of two modules: **pymouse** and **pykeyboard**. Once you
     import pymouse
     import pkeyboard
 
-Wiki Page for [[pymouse]] module.
+For more information about installing PyUserInput, the [[Installation]] page should be of assistance.
 
-Wiki Page for [[pykeyboard]] module.
+For more information about usage, see the[[Documentation]].
 
-Each of the modules provides two important classes. **pymouse** provides PyMouse and PyMouseEvent. **pykeyboard** provides PyKeyboard and PyKeyboardEvent. If you are interested in fabricating user input, you will want to use PyMouse and PyKeyboard for mouse and keyboard control respectively. See their pages for a more detailed documentation, [[PyMouse]] and [[PyKeyboard]].
