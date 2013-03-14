@@ -4,7 +4,7 @@ Depending on your platform, you will need the following python modules for PyUse
 * Mac - Qwartz, AppKit
 * Windows - pywin32, pyHook
 
-If you don't have the dependencies for your system, the installation of PyUserInput should warn you of that fact.
+If you don't have the dependencies appropriate for your system, the installation of PyUserInput should warn you of that fact.
 
 ### Using PyPI
 PyUserInput is registered on PyPI (Python Package Index) and updated periodically, so tools such as pip or easy_install should work.
