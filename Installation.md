@@ -17,4 +17,4 @@ You can download a [zip file from Github](https://github.com/SavinaRoja/PyUserIn
 
 `python setup.py install`
 
-If you are on linux and have a problem with permissions, you may need to prepend the command with sudo. If for any other reason you are having installation troubles, it might be my fault so drop me a message on GitHub
+If you are on linux and have a problem with permissions, you may need to prepend the command with sudo. For any other installation problems, open an issue on GitHub.
