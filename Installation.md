@@ -1,6 +1,6 @@
 ### Dependencies
 Depending on your platform, you will need the following python modules for PyUserInput to function:
-* Linux - Xlib
+* Linux - Xlib (python-xlib)
 * Mac - Qwartz, AppKit
 * Windows - pywin32, pyHook
 
